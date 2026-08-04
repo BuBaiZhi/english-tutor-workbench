@@ -1818,7 +1818,7 @@
   }
 
   function handleClick(event) {
-    const navButton = event.target.closest('.nav-btn');
+    const navButton = event.target.closest('.nav-btn[data-view]');
     if (navButton) {
       setView(navButton.dataset.view);
       closeSidebar();
