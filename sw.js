@@ -1,4 +1,4 @@
-const CACHE = 'english-tutor-workbench-v7';
+const CACHE = 'english-tutor-workbench-v8';
 const ASSETS = [
   './',
   './index.html',
